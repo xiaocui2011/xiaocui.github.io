@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小悴 | 二创音乐人</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0f101a;
+            color: #e8e8f2;
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #8cb6ff, #c58cff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .header p {
+            opacity: 0.75;
+            font-size: 17px;
+        }
+        .section {
+            margin-bottom: 50px;
+        }
+        .section h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            border-left: 4px solid #8cb6ff;
+            padding-left: 12px;
+        }
+        .work-item {
+            background: #1a1b2e;
+            padding: 18px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .work-item h3 {
+            font-size: 17px;
+            margin-bottom: 10px;
+        }
+        audio {
+            width: 100%;
+            margin-top: 8px;
+        }
+        .links a {
+            display: inline-block;
+            color: #8cb6ff;
+            text-decoration: none;
+            margin-right: 18px;
+            margin-bottom: 10px;
+        }
+        footer {
+            margin-top: 80px;
+            text-align: center;
+            opacity: 0.5;
+            font-size: 13px;
+            padding-top: 20px;
+            border-top: 1px solid #2a2b40;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>小悴</h1>
+        <p>二创音乐人 | 乐曲改编 · 游戏&动漫音乐重制</p>
+    </div>
+
+    <div class="section">
+        <h2>二创作品</h2>
+        
+        <div class="work-item">
+            <h3>作品1：XX动漫主题曲改编</h3>
+            <p>原作：XXX | 改编/混音：小悴</p>
+            <audio controls>
+                <source src="你的音乐文件地址.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放
+            
+        </div>
+
+        <div class="work-item">
+            <h3>作品2：XX游戏BGM重制</h3>
+            <p>原作：XXX | 改编/混音：小悴</p>
+            <audio controls>
+                <source src="你的音乐文件地址2.mp3" type="audio/mpeg">
+                您的浏览器不支持音频播放
+            
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>平台账号</h2>
+        <div class="links">
+            <a href="https://music.163.com/" target="_blank">网易云音乐</a>
+            <a href="https://www.douyin.com/" target="_blank">抖音</a>
+            <a href="https://space.bilibili.com/" target="_blank">哔哩哔哩</a>
+        </div>
+    </div>
+
+    <footer>
+        声明：本站二创改编曲目仅用于非商业交流，原作版权归原作者所有。
+    </footer>
+</body>
+</html>
